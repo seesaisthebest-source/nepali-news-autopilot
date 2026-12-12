@@ -45,6 +45,39 @@ async def _edge(text, voice, rate, pitch, out_path):
     return words
 
 
+def remap_caption(words, caption):
+    """Show `caption` (e.g. Roman Nepali) but keep the timing of the spoken words."""
+    rw = re.findall(r"\S+", caption)
+    if not words or not rw:
+        return words
+    if len(rw) == len(words):
+        return [{"w": r, "t0": w["t0"], "t1": w["t1"]} for r, w in zip(rw, words)]
+    tot_d = float(sum(len(w["w"]) for w in words)) or 1.0
+    cs, ts, acc = [], [], 0.0
+    for w in words:
+        cs.append(acc / tot_d)
+        ts.append(w["t0"])
+        acc += len(w["w"])
+    cs.append(1.0)
+    ts.append(words[-1]["t1"])
+    tot = float(sum(len(r) for r in rw))
+    out, acc = [], 0.0
+    for r in rw:
+        a = _interp(acc / tot, cs, ts)
+        acc += len(r)
+        b = _interp(acc / tot, cs, ts)
+        out.append({"w": r, "t0": a, "t1": b})
+    return out
+
+
+def _interp(x, xs, ys):
+    for i in range(1, len(xs)):
+        if x <= xs[i]:
+            span = (xs[i] - xs[i - 1]) or 1e-9
+            return ys[i - 1] + (ys[i] - ys[i - 1]) * (x - xs[i - 1]) / span
+    return ys[-1]
+
+
 def synth(text, cfg, out_path):
     v = cfg["voice"]
     words = asyncio.run(_edge(text, v["name"], v["rate"], v["pitch"], out_path))
@@ -72,6 +105,8 @@ def build_timeline(script, cfg, workdir, use_voice=True):
                 print(f"[voice] scene {i}: TTS failed ({e}); using estimated timing")
         if not ok:
             words, vdur = estimate_words(text)
+        if sc.get("caption"):
+            words = remap_caption(words, sc["caption"])
         words = [{"w": w["w"], "t0": w["t0"] + lead, "t1": w["t1"] + lead} for w in words]
         dur = max(2.2, lead + vdur + tail)
         s = dict(sc)
