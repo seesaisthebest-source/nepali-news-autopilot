@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "name": "BANKING",
+    "name2": "INFO",
+    "handle": "st_shadab_technical75",
+    "avatar": "avatar.png"
+  },
+  "video": {
+    "width": 720,
+    "height": 1280,
+    "scale": 1.5,
+    "fps": 30
+  },
+  "voice": {
+    "name": "ne-NP-SagarNeural",
+    "rate": "+0%",
+    "pitch": "+0Hz",
+    "lead": 0.2,
+    "tail": 0.35
+  },
+  "schedule": {
+    "timezone": "Asia/Kathmandu",
+    "slots": [
+      "15:00",
+      "21:00"
+    ],
+    "min_lead_minutes": 20
+  },
+  "youtube": {
+    "categoryId": "28",
+    "privacy": "private",
+    "madeForKids": false,
+    "language": "ne"
+  },
+  "music": {
+    "volume": 0.28,
+    "bpm": 96
+  }
+}
