@@ -1,39 +1,532 @@
 {
-  "brand": {
-    "name": "BANKING",
-    "name2": "INFO",
-    "handle": "st_shadab_technical75",
-    "avatar": "avatar.png"
+  "meta": {
+    "title": "Bank lai kasari thaha hunchha tapai ko khata bata FRAUD bhairaheko chha? | AI Fraud Detection #Shorts",
+    "description": "Bank le AI-Powered Fraud Detection System prayog garera tapai ko digital bani (sahar, device, kharcha pattern) jaanch garchha, ani pharak dekhiyema Risk Score badhayera Confirmation Call wa message pathaunchha.\n\n📲 All In One Alert app: link Instagram Bio ma\nInstagram: https://instagram.com/st_shadab_technical75\n\n#Shorts #BankingInfo #AI #FraudDetection #UPI #Nepali",
+    "tags": [
+      "bank fraud",
+      "AI fraud detection",
+      "UPI",
+      "All In One Alert",
+      "Shorts",
+      "नेपाली",
+      "technology"
+    ]
   },
-  "video": {
-    "width": 720,
-    "height": 1280,
-    "scale": 1.5,
-    "fps": 30
+  "thumbnail": {
+    "top": "Bank lai kasari thaha hunchha?",
+    "hot": "FRAUD",
+    "sub": "AI le pata lagaunchha!",
+    "icon": "bank"
   },
-  "voice": {
-    "name": "ne-NP-SagarNeural",
-    "rate": "+0%",
-    "pitch": "+0Hz",
-    "lead": 0.2,
-    "tail": 0.35
-  },
-  "schedule": {
-    "timezone": "Asia/Kathmandu",
-    "slots": [
-      "15:00",
-      "21:00"
-    ],
-    "min_lead_minutes": 20
-  },
-  "youtube": {
-    "categoryId": "28",
-    "privacy": "private",
-    "madeForKids": false,
-    "language": "ne"
-  },
-  "music": {
-    "volume": 0.28,
-    "bpm": 96
-  }
+  "scenes": [
+    {
+      "tag": "Bank Security",
+      "title": [
+        "Bank lai kasari thaha",
+        "fraud bhairaheko chha?"
+      ],
+      "say": "बैंकलाई कसरी थाहा हुन्छ, तपाईंको खाताबाट फ्रोड भइरहेको छ भनेर?",
+      "visual": {
+        "type": "bank",
+        "alert": "w:फ्रोड"
+      },
+      "caption": "Bank lai kasari thaha hunchha, tapai ko khata bata fraud bhairaheko chha bhanera?"
+    },
+    {
+      "tag": "AI System",
+      "title": [
+        "AI-Powered",
+        "Fraud Detection"
+      ],
+      "say": "वास्तवमा, यसको पछाडि बैंकको AI-Powered Fraud Detection System काम गर्छ!",
+      "visual": {
+        "type": "chip",
+        "ai": true,
+        "shield": "p0.55",
+        "bank": "p0.75"
+      },
+      "caption": "Wastawa ma, yesko pachhadi bank ko AI-Powered Fraud Detection System kaam garchha!"
+    },
+    {
+      "tag": "How it works",
+      "title": [
+        "Jaba tapai",
+        "payment garnuhunchha"
+      ],
+      "say": "जब तपाईं पेमेन्ट गर्नुहुन्छ,",
+      "visual": {
+        "type": "phone_bank"
+      },
+      "caption": "Jaba tapai payment garnuhunchha,"
+    },
+    {
+      "tag": "How it works",
+      "title": [
+        "Rakam matra hoina",
+        "Digital bani!"
+      ],
+      "cont": true,
+      "say": "यो सिस्टमले रकम मात्र होइन, तपाईंको डिजिटल बानी पनि जाँच गर्छ।",
+      "visual": {
+        "type": "phone_bank",
+        "pre": true,
+        "boxes": [
+          {
+            "label": "Rakam matra",
+            "kind": "bad",
+            "at": "p0.25"
+          },
+          {
+            "label": "Digital bani",
+            "kind": "good",
+            "at": "p0.6"
+          }
+        ]
+      },
+      "caption": "Yo system le rakam matra hoina, tapai ko digital bani pani jaanch garchha."
+    },
+    {
+      "tag": "Digital Habits",
+      "title": [
+        "Tapai kun sahar bata",
+        "payment gardai?"
+      ],
+      "say": "तपाईं कुन सहरबाट पेमेन्ट गर्दै हुनुहुन्छ,",
+      "visual": {
+        "type": "habits",
+        "show": 1,
+        "prefill": 0,
+        "cards": [
+          {
+            "icon": "pin",
+            "t": "Sahar",
+            "s": "Location",
+            "c": "#ef4444"
+          },
+          {
+            "icon": "device",
+            "t": "Device",
+            "s": "Device",
+            "c": "#38bdf8"
+          },
+          {
+            "icon": "bars",
+            "t": "Kharcha pattern",
+            "s": "Spending Pattern",
+            "c": "#22c55e"
+          }
+        ]
+      },
+      "caption": "Tapai kun sahar bata payment gardai hunuhunchha,"
+    },
+    {
+      "tag": "Digital Habits",
+      "title": [
+        "Kun device",
+        "prayog gardai?"
+      ],
+      "cont": true,
+      "say": "कुन डिभाइस प्रयोग गर्दै हुनुहुन्छ,",
+      "visual": {
+        "type": "habits",
+        "show": 2,
+        "prefill": 1,
+        "cards": [
+          {
+            "icon": "pin",
+            "t": "Sahar",
+            "s": "Location",
+            "c": "#ef4444"
+          },
+          {
+            "icon": "device",
+            "t": "Device",
+            "s": "Device",
+            "c": "#38bdf8"
+          },
+          {
+            "icon": "bars",
+            "t": "Kharcha pattern",
+            "s": "Spending Pattern",
+            "c": "#22c55e"
+          }
+        ]
+      },
+      "caption": "Kun device prayog gardai hunuhunchha,"
+    },
+    {
+      "tag": "Digital Habits",
+      "title": [
+        "Kharcha ko pattern",
+        "kasto chha?"
+      ],
+      "cont": true,
+      "say": "र तपाईंको खर्च गर्ने प्याटर्न कस्तो छ?",
+      "visual": {
+        "type": "habits",
+        "show": 3,
+        "prefill": 2,
+        "cards": [
+          {
+            "icon": "pin",
+            "t": "Sahar",
+            "s": "Location",
+            "c": "#ef4444"
+          },
+          {
+            "icon": "device",
+            "t": "Device",
+            "s": "Device",
+            "c": "#38bdf8"
+          },
+          {
+            "icon": "bars",
+            "t": "Kharcha pattern",
+            "s": "Spending Pattern",
+            "c": "#22c55e"
+          }
+        ]
+      },
+      "caption": "ra tapai ko kharcha garne pattern kasto chha?"
+    },
+    {
+      "tag": "Anomaly",
+      "title": [
+        "Normal pattern bhanda",
+        "pharak?"
+      ],
+      "say": "जब कुनै ट्रान्जेक्सन तपाईंको नर्मल प्याटर्नभन्दा फरक हुन्छ,",
+      "visual": {
+        "type": "anomaly"
+      },
+      "caption": "Jaba kunai transaction tapai ko normal pattern bhanda pharak hunchha,"
+    },
+    {
+      "tag": "Anomaly",
+      "title": [
+        "Anjaan location",
+        "Naya device, thulo rakam"
+      ],
+      "cont": true,
+      "say": "जस्तै अनजान लोकेसन वा नयाँ डिभाइसबाट ठूलो रकम,",
+      "visual": {
+        "type": "anomaly",
+        "pre": true,
+        "anomaly": "p0.3",
+        "big": "₹ Thulo rakam",
+        "badges": [
+          {
+            "icon": "pin",
+            "t": "Anjaan location",
+            "at": "p0.5"
+          },
+          {
+            "icon": "device",
+            "t": "Naya device",
+            "at": "p0.8"
+          }
+        ]
+      },
+      "caption": "jastai anjaan location wa naya device bata thulo rakam,"
+    },
+    {
+      "tag": "Risk Engine",
+      "title": [
+        "Risk Score",
+        "badhchha"
+      ],
+      "say": "तब सिस्टमको Risk Score बढ्छ, र जोखिम धेरै भयो भने,",
+      "visual": {
+        "type": "gauge",
+        "a0": 95,
+        "a1": 160,
+        "at": "p0.2",
+        "high": "p0.8"
+      },
+      "caption": "tab system ko Risk Score badhchha, ra jokhim dherai bhayo bhane,"
+    },
+    {
+      "tag": "Bank Action",
+      "title": [
+        "Confirmation Call",
+        "wa message"
+      ],
+      "say": "बैंकले तपाईंलाई Confirmation Call वा मेसेज पठाएर सोध्न सक्छ",
+      "visual": {
+        "type": "alert_card",
+        "q": "Ke yo payment tapai le gareko ho?",
+        "amt": "₹49,999 • Naya device",
+        "loc": "Anjaan location"
+      },
+      "caption": "bank le tapai lai Confirmation Call wa message pathayera sodhna sakchha"
+    },
+    {
+      "tag": "Bank Action",
+      "title": [
+        "Ke yo payment",
+        "tapai le gareko ho?"
+      ],
+      "cont": true,
+      "say": "कि के यो पेमेन्ट तपाईंले नै गर्नुभएको हो?",
+      "visual": {
+        "type": "alert_card",
+        "q": "Ke yo payment tapai le gareko ho?",
+        "amt": "₹49,999 • Naya device",
+        "loc": "Anjaan location",
+        "buttons": "p0.5",
+        "yes": "Ho, maile gare",
+        "no": "Hoina, maile gareko hoina"
+      },
+      "caption": "ki ke yo payment tapai le nai gareko ho?"
+    },
+    {
+      "tag": "The Truth",
+      "title": [
+        "Suraksha password ma",
+        "matra hoina"
+      ],
+      "say": "अर्थात् तपाईंको बैंकिङ सुरक्षा पासवर्डमा मात्र होइन,",
+      "visual": {
+        "type": "lock_ai",
+        "lockLabel": "Sirf password",
+        "x": "p0.6"
+      },
+      "caption": "arthat tapai ko banking suraksha password ma matra hoina,"
+    },
+    {
+      "tag": "The Truth",
+      "title": [
+        "Baru advanced AI",
+        "analytics ma"
+      ],
+      "cont": true,
+      "say": "बरु एडभान्स्ड AI एनालिटिक्समा अडिएको छ।",
+      "visual": {
+        "type": "lock_ai",
+        "ai": true,
+        "lockLabel": "Sirf password",
+        "aiLabel": "AI Analytics"
+      },
+      "caption": "baru advanced AI analytics ma adiyeko chha."
+    },
+    {
+      "tag": "My Own App",
+      "title": [
+        "Rokkinuhos"
+      ],
+      "say": "रोक्किनुहोस् साथीहरू!",
+      "visual": {
+        "type": "stop"
+      },
+      "caption": "Rokkinuhos sathiharu!"
+    },
+    {
+      "tag": "My Own App",
+      "title": [
+        "Maile aafai banayeko",
+        "app"
+      ],
+      "cont": true,
+      "say": "टेक्नोलोजीको कुरा भइरहेको छ भने, म तपाईंलाई आफैंले बनाएको एउटा एपबारे बताउन चाहन्छु।",
+      "visual": {
+        "type": "stop"
+      },
+      "caption": "Technology ko kura bhairaheko chha bhane, ma tapai lai aafai banayeko euta app bare batauna chahanchhu."
+    },
+    {
+      "tag": "My Own App",
+      "title": [
+        "All In One",
+        "Alert"
+      ],
+      "say": "जसको नाम हो, All In One Alert।",
+      "visual": {
+        "type": "app_icon"
+      },
+      "caption": "Jasko naam ho, All In One Alert."
+    },
+    {
+      "tag": "UPI Payments",
+      "title": [
+        "Jun sukai UPI bata",
+        "payment linuhunchha?"
+      ],
+      "say": "यदि तपाईं PhonePe, Google Pay, Paytm वा जुनसुकै UPI बाट पेमेन्ट लिनुहुन्छ भने,",
+      "visual": {
+        "type": "upi",
+        "t2": "w:Google",
+        "t3": "w:Paytm",
+        "t4": "p0.8"
+      },
+      "caption": "Yadi tapai PhonePe, Google Pay, Paytm wa jun sukai UPI bata payment linuhunchha bhane,"
+    },
+    {
+      "tag": "Payment Alerts",
+      "title": [
+        "Payment Alert",
+        "ab Voice ma"
+      ],
+      "say": "यो एपले तपाईंको Payment Notification लाई Voice Alert मा सुनाउन मद्दत गर्छ।",
+      "visual": {
+        "type": "shot",
+        "img": "voice_phone.png",
+        "nat": 480,
+        "w": 480,
+        "blend": "lite",
+        "wave": true
+      },
+      "caption": "Yo app le tapai ko Payment Notification lai Voice Alert ma sunauna madat garchha."
+    },
+    {
+      "tag": "Record",
+      "title": [
+        "Transactions",
+        "ko record"
+      ],
+      "say": "र Transactions को रेकर्ड राख्न पनि मद्दत गर्छ।",
+      "visual": {
+        "type": "shot",
+        "img": "analytics_phone.png",
+        "nat": 300,
+        "w": 330,
+        "blend": "lite"
+      },
+      "caption": "ra Transactions ko record rakhna pani madat garchha."
+    },
+    {
+      "tag": "For Everyone",
+      "title": [
+        "Pasale hunuhos",
+        "wa UPI User"
+      ],
+      "say": "तपाईं पसलेदार हुनुहोस् वा UPI User, यो एप सबैका लागि उपयोगी हुन सक्छ।",
+      "visual": {
+        "type": "store_user",
+        "a": "Pasale",
+        "b": "UPI User",
+        "pill": "Sabai ko lagi upayogi",
+        "pillAt": "p0.75"
+      },
+      "caption": "Tapai pasale hunuhos wa UPI User, yo app sabai ko lagi upayogi huna sakchha."
+    },
+    {
+      "tag": "Free",
+      "title": [
+        "App purai",
+        "FREE chha"
+      ],
+      "say": "र सबैभन्दा राम्रो कुरा, एप पूरै FREE छ!",
+      "visual": {
+        "type": "free"
+      },
+      "caption": "ra sabai bhanda ramro kura, app purai FREE chha!"
+    },
+    {
+      "tag": "Free",
+      "title": [
+        "Kunai charge",
+        "lagdaina!"
+      ],
+      "cont": true,
+      "say": "कुनै चार्ज तिर्नुपर्दैन!",
+      "visual": {
+        "type": "free",
+        "pill": "₹0 charge",
+        "pillAt": "p0.4"
+      },
+      "caption": "Kunai charge tirnupardaina!"
+    },
+    {
+      "tag": "Download",
+      "title": [
+        "Link paincha",
+        "Instagram Bio ma"
+      ],
+      "say": "यदि तपाईं पनि यो एप प्रयोग गर्न चाहनुहुन्छ भने, डाउनलोड लिङ्क मेरो Instagram Bio मा पाउनुहुनेछ।",
+      "visual": {
+        "type": "shot",
+        "img": "instagram_profile.png",
+        "nat": 640,
+        "w": 620,
+        "blend": "lite",
+        "rings": [
+          {
+            "x": 30,
+            "y": 398,
+            "w": 236,
+            "h": 32,
+            "at": "p0.6"
+          }
+        ]
+      },
+      "caption": "Yadi tapai pani yo app prayog garna chahanuhunchha bhane, download link mero Instagram Bio ma paunuhunchha."
+    },
+    {
+      "tag": "Play Store",
+      "title": [
+        "Wa seedhai",
+        "Google Play bata"
+      ],
+      "say": "वा तपाईं यसलाई सिधै Google Play बाट डाउनलोड गर्न सक्नुहुन्छ।",
+      "visual": {
+        "type": "shot",
+        "img": "playstore_phone.png",
+        "nat": 305,
+        "w": 330,
+        "blend": "lite"
+      },
+      "caption": "Wa tapai yeslai seedhai Google Play bata download garna sakhnuhunchha."
+    },
+    {
+      "tag": "Support",
+      "title": [
+        "Kunai prashna wa madat?",
+        "Direct Message garnuhos"
+      ],
+      "say": "एपबारे कुनै प्रश्न वा मद्दत चाहिएमा, मलाई Instagram मा Direct Message गर्न सक्नुहुन्छ।",
+      "visual": {
+        "type": "shot",
+        "img": "instagram_profile_dm.png",
+        "nat": 640,
+        "w": 620,
+        "blend": "lite",
+        "rings": [
+          {
+            "x": 206,
+            "y": 540,
+            "w": 170,
+            "h": 50,
+            "at": "p0.65"
+          }
+        ]
+      },
+      "caption": "App bare kunai prashna wa madat chahiyema, malai Instagram ma Direct Message garna sakhnuhunchha."
+    },
+    {
+      "tag": "Stay Connected",
+      "title": [
+        "Yastai jaankari ko lagi",
+        "Follow garnuhos"
+      ],
+      "cont": true,
+      "say": "यस्तै रोचक जानकारीका लागि Follow गर्नुहोस्!",
+      "visual": {
+        "type": "shot",
+        "img": "instagram_profile_dm.png",
+        "nat": 640,
+        "w": 620,
+        "blend": "lite",
+        "rings": [
+          {
+            "x": 30,
+            "y": 540,
+            "w": 170,
+            "h": 50,
+            "at": "p0.5"
+          }
+        ]
+      },
+      "caption": "Yastai rochak jaankari ko lagi Follow garnuhos!"
+    }
+  ]
 }
