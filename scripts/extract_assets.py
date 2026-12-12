@@ -1,5 +1,6 @@
 """Original video bata app screenshot / icon crop garne (workflow ma aafai chalchha).
 Usage: python scripts/extract_assets.py source.mp4"""
+import glob
 import subprocess
 import sys
 from pathlib import Path
@@ -9,7 +10,10 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 A = ROOT / "assets"
 A.mkdir(exist_ok=True)
-SRC = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / "source.mp4")
+_c = [sys.argv[1]] if len(sys.argv) > 1 and Path(sys.argv[1]).exists() else sorted(glob.glob(str(ROOT / "*.mp4")))
+if not _c:
+    sys.exit("ERROR: repo ko root ma .mp4 video chhaina. Add file > Upload files garnus")
+SRC = _c[0]
 
 # (second, crop box x0,y0,x1,y1 on the 720x1280 frame, output name)
 CROPS = [
