@@ -1,0 +1,122 @@
+{
+  "brand": "THE PUBLIC RECORD",
+  "voice": "ne-NP-HemkalaNeural",
+  "rate": "+0%",
+  "youtube": {
+    "title": "तपाईंको wallet का ५ cards: Debit, Credit, Prepaid, Forex, Secured #shorts",
+    "description": "Debit, Credit, Prepaid, Forex र Secured card बीचको फरक सजिलो भाषामा। शैक्षिक जानकारी मात्र, वित्तीय सल्लाह होइन।",
+    "tags": ["banking", "credit card", "debit card", "banking info", "nepal"]
+  },
+  "scenes": [
+    {
+      "title": "wallet का {{red|५ cards}} 💳",
+      "narration": "के तपाईंलाई थाहा छ, तपाईंको wallet मा पाँच किसिमका card हुन सक्छन्? सजिलो भाषामा बुझौं।",
+      "blocks": [
+        {"type": "cards", "items": [
+          {"tag": "DEBIT", "label": "DEBIT CARD", "color": "blue"},
+          {"tag": "CREDIT", "label": "CREDIT CARD", "color": "red"},
+          {"tag": "PREPAID", "label": "PREPAID CARD", "color": "green"},
+          {"tag": "FOREX", "label": "FOREX CARD", "color": "purple"},
+          {"tag": "SECURED", "label": "SECURED CREDIT", "color": "teal"},
+          {"title": "Visa · Mastercard", "sub": "UnionPay · Networks"}
+        ]}
+      ]
+    },
+    {
+      "title": "पहिलो · {{blue|Debit Card}} 💳",
+      "narration": "Debit card सिधै तपाईंको बैंक खातासँग जोडिएको हुन्छ। यसको मतलब, तपाईं आफ्नै पैसा खर्च गरिरहनुभएको छ।",
+      "blocks": [
+        {"type": "card", "tag": "DEBIT", "label": "DEBIT CARD", "color": "blue"},
+        {"type": "boxes", "sep": "⇄", "items": [
+          {"icon": "🏦", "text": "बैंक खाता", "color": "blue"},
+          {"icon": "💳", "text": "Debit Card", "color": "ink"}
+        ]},
+        {"type": "stat", "small": "Debit = आफ्नै पैसा", "big": "खर्च भइरहेको छ 💸", "color": "blue"}
+      ]
+    },
+    {
+      "title": "दोस्रो · {{red|Credit Card}} 🧾",
+      "narration": "Credit card मा बैंकको पैसा खर्च हुन्छ, र तपाईंले पछि तिर्नुहुन्छ। समयमै तिर्दा सामान्यतया केही हप्तासम्म ब्याज लाग्दैन, तर यो बैंकअनुसार फरक हुन्छ।",
+      "blocks": [
+        {"type": "card", "tag": "CREDIT", "label": "CREDIT CARD", "color": "red"},
+        {"type": "boxes", "items": [
+          {"icon": "🏦", "text": "बैंकको पैसा खर्च", "color": "red"},
+          {"icon": "🧾", "text": "पछि तिर्ने", "color": "orange"}
+        ]},
+        {"type": "stat", "small": "ब्याज नलाग्ने अवधि (बैंकअनुसार फरक)", "big": "केही हप्तासम्म", "color": "green"}
+      ]
+    },
+    {
+      "title": "तेस्रो · {{green|Prepaid Card}} 💰",
+      "narration": "Prepaid card मा तपाईंले पहिले पैसा हाल्नुपर्छ, अनि त्यति नै खर्च गर्न सक्नुहुन्छ। यसमा उधारोको झन्झट हुँदैन।",
+      "blocks": [
+        {"type": "card", "tag": "PREPAID", "label": "PREPAID CARD", "color": "green"},
+        {"type": "boxes", "sep": "→", "items": [
+          {"icon": "💵", "text": "पहिले पैसा हाल्ने", "color": "green"},
+          {"icon": "🛍️", "text": "अनि खर्च गर्ने", "color": "ink"}
+        ]},
+        {"type": "pill", "text": "जति हाल्यो, त्यति नै खर्च"}
+      ]
+    },
+    {
+      "title": "चौथो · {{purple|Forex Card}} ✈️",
+      "narration": "Forex card विदेश यात्राका लागि हो। यसमा डलर, युरो जस्ता विदेशी मुद्रा पहिले नै राख्न सकिन्छ।",
+      "blocks": [
+        {"type": "card", "tag": "FOREX", "label": "FOREX CARD", "color": "purple"},
+        {"type": "boxes", "items": [
+          {"icon": "💶", "text": "Dollar · Euro", "color": "purple"},
+          {"icon": "🌍", "text": "विदेश यात्रा", "color": "blue"}
+        ]}
+      ]
+    },
+    {
+      "title": "पाँचौं · {{teal|Secured Credit Card}}",
+      "narration": "यदि तपाईंको credit history छैन भने, Secured card एउटा सुरुवात हुन सक्छ। यसमा तपाईंको FD, अर्थात् मुद्दती निक्षेपको बदलामा card दिइन्छ। सबै बैंकले यो सुविधा दिँदैनन्।",
+      "blocks": [
+        {"type": "card", "tag": "SECURED", "label": "SECURED CREDIT", "color": "teal"},
+        {"type": "stat", "small": "यदि credit history छैन भने", "big": "FD को बदलामा card ✅", "color": "teal"}
+      ]
+    },
+    {
+      "title": "Network को {{orange|फरक}} 🌐",
+      "narration": "Visa, Mastercard र UnionPay बैंक होइनन्। यी payment network हुन्, जसले card र बैंकबीचको कारोबार जोड्छन्।",
+      "blocks": [
+        {"type": "boxes", "items": [
+          {"icon": "💳", "text": "Visa", "color": "blue"},
+          {"icon": "💳", "text": "Mastercard", "color": "red"},
+          {"icon": "💳", "text": "UnionPay", "color": "green"}
+        ]},
+        {"type": "boxes", "sep": "→", "items": [
+          {"icon": "💳", "text": "Card", "color": "ink"},
+          {"icon": "🌐", "text": "Network", "color": "orange"},
+          {"icon": "🏦", "text": "Bank", "color": "blue"}
+        ]},
+        {"type": "stat", "small": "Visa · Mastercard · UnionPay", "big": "बैंक होइन, payment network ✅", "color": "blue"}
+      ]
+    },
+    {
+      "title": "{{blue|Visa}} र {{red|Mastercard}}",
+      "narration": "Visa र Mastercard को स्वीकार्यता धेरै देशमा व्यापक छ, त्यसैले विदेशमा बढी काम लाग्छ।",
+      "blocks": [
+        {"type": "stat", "small": "International acceptance", "big": "बढी व्यापक 🌍", "color": "blue"},
+        {"type": "boxes", "items": [
+          {"icon": "💳", "text": "Visa", "color": "blue"},
+          {"icon": "💳", "text": "Mastercard", "color": "red"}
+        ]},
+        {"type": "stat", "small": "त्यसैले", "big": "विदेशमा उपयोगी ✈️", "color": "green"}
+      ]
+    },
+    {
+      "title": "तपाईंको wallet मा {{red|कुन}} card?",
+      "narration": "अब comment मा लेख्नुहोस्, तपाईंको wallet मा कुन card छ, Debit कि Credit?",
+      "blocks": [
+        {"type": "boxes", "items": [
+          {"icon": "💳", "text": "DEBIT", "color": "blue"},
+          {"icon": "🧾", "text": "CREDIT", "color": "red"}
+        ]},
+        {"type": "pill", "text": "💬 Comment गर्नुहोस्..."},
+        {"type": "note", "text": "शैक्षिक जानकारी मात्र, सल्लाह होइन।<br>निर्णय आफ्नो बैंकका नियमअनुसार गर्नुहोस्।"}
+      ]
+    }
+  ]
+}
