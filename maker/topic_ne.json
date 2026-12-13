@@ -1,6 +1,7 @@
 {
   "brand": "THE PUBLIC RECORD",
-  "voice": "ne-NP-HemkalaNeural",
+  "engine": "edge",
+  "voice": "hi-IN-SwaraNeural",
   "rate": "+0%",
   "youtube": {
     "title": "तपाईंको wallet का ५ cards: Debit, Credit, Prepaid, Forex, Secured #shorts",
