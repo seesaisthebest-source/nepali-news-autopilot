@@ -1,0 +1,47 @@
+name: Make video
+on:
+  workflow_dispatch:
+    inputs:
+      topic_file:
+        description: "Topic json (e.g. maker/topic.json)"
+        default: "maker/topic.json"
+      idea:
+        description: "Optional: naya topic idea (AI le script banaucha, ANTHROPIC_API_KEY chahincha)"
+        default: ""
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fonts + ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-color-emoji
+
+      - name: Python deps + Chromium
+        run: |
+          pip install -r maker/requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Script banaune (optional)
+        if: ${{ inputs.idea != '' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IDEA: ${{ inputs.idea }}
+        run: |
+          python maker/generate_topic.py "$IDEA" maker/topics/generated.json
+          echo "TOPIC=maker/topics/generated.json" >> $GITHUB_ENV
+
+      - name: Video banaune
+        env:
+          TOPIC_FILE: ${{ inputs.topic_file }}
+        run: python maker/make_video.py "${TOPIC:-$TOPIC_FILE}" --out out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/
