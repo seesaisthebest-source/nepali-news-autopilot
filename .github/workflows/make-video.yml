@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       topic_file:
-        description: "Topic json (e.g. maker/topic.json)"
-        default: "maker/topic.json"
+        description: "Topic json (e.g. maker/topic_ne.json)"
+        default: "maker/topic_ne.json"
       idea:
         description: "Optional: naya topic idea (AI le script banaucha, ANTHROPIC_API_KEY chahincha)"
         default: ""
@@ -24,7 +24,7 @@ jobs:
 
       - name: Python deps + Chromium
         run: |
-          pip install -r maker/requirements.txt
+          pip install playwright edge-tts requests
           playwright install --with-deps chromium
 
       - name: Script banaune (optional)
