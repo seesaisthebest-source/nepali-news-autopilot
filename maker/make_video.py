@@ -227,7 +227,11 @@ def make_scene_audio(i, scene, topic, tmp, silent):
         run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", f"{dur:.3f}", str(wav)])
         return dur, wav, voice_s
     mp3 = tmp / f"a{i}.mp3"
-    asyncio.run(tts(text, mp3, topic.get("voice", "hi-IN-SwaraNeural"), topic.get("rate", "+0%")))
+    if topic.get("engine", "edge") == "gtts":      # Google Nepali voice
+        from gtts import gTTS
+        gTTS(text=text, lang=topic.get("gtts_lang", "ne")).save(str(mp3))
+    else:                                          # Edge voice (default)
+        asyncio.run(tts(text, mp3, topic.get("voice", "hi-IN-SwaraNeural"), topic.get("rate", "+0%")))
     voice_s = probe_duration(mp3)
     dur = lead + voice_s + tail
     wav = tmp / f"a{i}.wav"
