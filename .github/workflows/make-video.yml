@@ -5,6 +5,13 @@ on:
       topic_file:
         description: "Topic json (e.g. maker/topic_ne.json)"
         default: "maker/topic_ne.json"
+      publish_at:
+        description: "Nepal time HH:MM (jastai 16:00). Khali chhodyo bhane turuntai public hunchha"
+        default: "16:00"
+      upload:
+        description: "YouTube ma upload garne?"
+        type: boolean
+        default: true
       idea:
         description: "Optional: naya topic idea (AI le script banaucha, ANTHROPIC_API_KEY chahincha)"
         default: ""
@@ -24,7 +31,7 @@ jobs:
 
       - name: Python deps + Chromium
         run: |
-          pip install playwright edge-tts requests
+          pip install playwright edge-tts gTTS requests google-api-python-client google-auth
           playwright install --with-deps chromium
 
       - name: Script banaune (optional)
@@ -40,6 +47,15 @@ jobs:
         env:
           TOPIC_FILE: ${{ inputs.topic_file }}
         run: python maker/make_video.py "${TOPIC:-$TOPIC_FILE}" --out out
+
+      - name: YouTube ma upload
+        if: ${{ inputs.upload }}
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+        run: python maker/upload_video.py --dir out --at "$PUBLISH_AT"
 
       - uses: actions/upload-artifact@v4
         with:
